@@ -1,0 +1,1 @@
+"""Contact cleaning application logic."""
